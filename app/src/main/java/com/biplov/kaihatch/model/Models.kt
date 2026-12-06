@@ -33,7 +33,6 @@ enum class AppLanguage(
         nativeName = "Bahasa Indonesia",
         labelResId = R.string.language_indonesian,
         subtitleResId = R.string.language_indonesian_subtitle
-    ),
     );
 
     val languageTag: String
