@@ -76,17 +76,14 @@ Recovery and restoration are **conditional**, not guaranteed after every interru
 ### Built for Android
 
 - **Material 3 Expressive UI:** Animated, expandable Settings; themes, accent palettes, and haptic feedback.
-- **32 language options:** In-app language picker, with system-language selection where supported.
+- **2 language options (Bahasa Indonesia & English):** In-app language picker, with system-language selection where supported.
 - **Local storage support:** Internal storage, Downloads, and compatible SD/USB storage via Android's Storage Access Framework (SAF). Optional **All Files Access** can improve direct local-file access and recovery compatibility.
 - **Built-in GitHub updates:** Check for a new stable release in **Settings → About**, receive update notifications, and download an APK verified against its SHA-256, package, version, and signing certificate. Installation uses Android's system installer and requires your confirmation.
 
 <details>
-<summary><strong>View all 32 supported language options</strong></summary>
+<summary><strong>View all 2 supported language options</strong></summary>
 
-English · Spanish · French · German · Italian · Portuguese (Brazil) · Portuguese (Portugal) · Dutch  
-Russian · Ukrainian · Polish · Czech · Romanian · Hungarian · Greek · Turkish  
-Swedish · Danish · Norwegian Bokmål · Finnish · Arabic · Hebrew · Persian  
-Japanese · Korean · Chinese (Simplified) · Chinese (Traditional) · Indonesian · Malay · Vietnamese · Thai · Filipino
+English · Indonesian (Bahasa Indonesia)
 
 </details>
 

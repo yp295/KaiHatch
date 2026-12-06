@@ -20,6 +20,21 @@ android {
     versionName = "1.1.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+    // Hanya sertakan resource bahasa Inggris + Indonesia di APK, walau folder
+    // values bahasa lain masih ada di repo (penghapusan folder di remote
+    // menyusul). "in" = qualifier lama Indonesia, "id" = tag BCP-47 baru.
+    resConfigs("en", "in", "id")
+  }
+
+  // Khusus POCO F4 + Asus Max Pro M1: keduanya arm64-v8a, jadi APK hanya arm64.
+  splits {
+    abi {
+      isEnable = true
+      reset()
+      include("arm64-v8a")
+      isUniversalApk = false
+    }
   }
 
   // Signing configurations for debug and release builds.

@@ -100,7 +100,7 @@ fun CompactLanguageSelectorButton(
     val surfaceContainerHigh = MaterialTheme.colorScheme.surfaceContainerHigh
 
     val effectiveSelected = if (!isSystemLanguageSupported && selectedLanguage == AppLanguage.SYSTEM) {
-        AppLanguage.ENGLISH
+        AppLanguage.INDONESIAN
     } else {
         selectedLanguage
     }
@@ -184,7 +184,7 @@ fun LanguagePickerDialog(
     val onSurfaceVariant = MaterialTheme.colorScheme.onSurfaceVariant
 
     val effectiveSelectedLanguage = if (!isSystemLanguageSupported && selectedLanguage == AppLanguage.SYSTEM) {
-        AppLanguage.ENGLISH
+        AppLanguage.INDONESIAN
     } else {
         selectedLanguage
     }

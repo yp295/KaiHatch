@@ -488,7 +488,7 @@ private fun OnboardingWelcomeStep(
         // Material 3 Expressive full-width tonal row for App Language
         val view = LocalView.current
         val effectiveSelectedLanguage = if (selectedLanguage == AppLanguage.SYSTEM && !isSystemLanguageSupported) {
-            AppLanguage.ENGLISH
+            AppLanguage.INDONESIAN
         } else {
             selectedLanguage
         }

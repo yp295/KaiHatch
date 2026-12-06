@@ -500,7 +500,7 @@ fun SettingsScreen(
             }
 
         val effectiveAppLanguage = if (appLanguage == AppLanguage.SYSTEM && !isSystemLanguageSupported) {
-            AppLanguage.ENGLISH
+            AppLanguage.INDONESIAN
         } else {
             appLanguage
         }

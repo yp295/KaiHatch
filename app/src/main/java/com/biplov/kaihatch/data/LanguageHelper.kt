@@ -67,7 +67,7 @@ object LanguageHelper {
     }
 
     /**
-     * Matches the device's current system language against the 32 supported [AppLanguage] locales
+     * Matches the device's current system language against the 2 supported [AppLanguage] locales
      * (including regional variants), returning `null` if the device language is unsupported.
      */
     fun matchDeviceSystemLanguage(context: Context? = null): AppLanguage? {
@@ -77,7 +77,7 @@ object LanguageHelper {
 
     /**
      * Returns `true` if the device's current system language (or regional variant) is supported
-     * by KaiHatch's 32 translations, or `false` if unsupported.
+     * by KaiHatch's 2 translations, or `false` if unsupported.
      */
     fun isDeviceLanguageSupported(context: Context? = null): Boolean {
         return matchDeviceSystemLanguage(context) != null
@@ -88,11 +88,11 @@ object LanguageHelper {
      * the device's system language tag:
      * - Fresh installs (`hasUserSavedPreference == false`):
      *   - Supported device language -> [AppLanguage.SYSTEM]
-     *   - Unsupported device language -> [AppLanguage.ENGLISH]
+     *   - Unsupported device language -> [AppLanguage.INDONESIAN] (default Bahasa Indonesia untuk build ini)
      * - Existing user manual selection (`hasUserSavedPreference == true`):
-     *   - Explicit language (e.g., `SPANISH`, `ENGLISH`, `JAPANESE`) -> never overridden!
+     *   - Explicit language (e.g., `ENGLISH`, `INDONESIAN`) -> never overridden!
      *   - `SYSTEM` -> [AppLanguage.SYSTEM] when device language is supported, or falls back to
-     *     [AppLanguage.ENGLISH] while device language is unsupported.
+     *     [AppLanguage.INDONESIAN] while device language is unsupported.
      */
     fun resolveEffectiveLanguageForState(
         hasUserSavedPreference: Boolean,
@@ -101,11 +101,11 @@ object LanguageHelper {
     ): AppLanguage {
         val isSystemSupported = AppLanguage.matchSupportedLanguage(systemLanguageTag) != null
         if (!hasUserSavedPreference) {
-            return if (isSystemSupported) AppLanguage.SYSTEM else AppLanguage.ENGLISH
+            return if (isSystemSupported) AppLanguage.SYSTEM else AppLanguage.INDONESIAN
         }
         val savedLang = AppLanguage.fromSavedValue(savedPreferenceRaw)
         return if (savedLang == AppLanguage.SYSTEM && !isSystemSupported) {
-            AppLanguage.ENGLISH
+            AppLanguage.INDONESIAN
         } else {
             savedLang
         }
@@ -267,16 +267,12 @@ object LanguageHelper {
 
     fun resolveLocaleList(language: AppLanguage, context: Context? = null): LocaleList {
         val effectiveLang = when (language) {
-            AppLanguage.SYSTEM -> matchDeviceSystemLanguage(context) ?: AppLanguage.ENGLISH
+            AppLanguage.SYSTEM -> matchDeviceSystemLanguage(context) ?: AppLanguage.INDONESIAN
             else -> language
         }
-        val tags = if (effectiveLang == AppLanguage.FILIPINO) {
-            "fil,tl"
-        } else {
-            effectiveLang.tag
-        }
+        val tags = effectiveLang.tag
         val parsed = LocaleList.forLanguageTags(tags)
-        return if (!parsed.isEmpty) parsed else LocaleList(Locale.ENGLISH)
+        return if (!parsed.isEmpty) parsed else LocaleList.forLanguageTags("id")
     }
 
     fun isRtlLocale(locale: Locale?): Boolean {

@@ -454,7 +454,7 @@ class HatchViewModel(application: Application) : AndroidViewModel(application) {
         val systemSupported = LanguageHelper.isDeviceLanguageSupported(app)
         _isSystemLanguageSupported.value = systemSupported
         val effectiveLanguage = if (language == AppLanguage.SYSTEM && !systemSupported) {
-            AppLanguage.ENGLISH
+            AppLanguage.INDONESIAN
         } else {
             language
         }

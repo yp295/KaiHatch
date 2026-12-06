@@ -286,78 +286,19 @@ class ExampleUnitTest {
 
     @Test
     fun testAppLanguageAndAccentModels() {
+        // Hanya 3 entri: SYSTEM, ENGLISH, INDONESIAN
         assertEquals("", com.biplov.kaihatch.model.AppLanguage.SYSTEM.tag)
         assertEquals("System Default", com.biplov.kaihatch.model.AppLanguage.SYSTEM.label)
         assertEquals("System Default", com.biplov.kaihatch.model.AppLanguage.SYSTEM.nativeName)
         assertEquals("en", com.biplov.kaihatch.model.AppLanguage.ENGLISH.tag)
         assertEquals("English", com.biplov.kaihatch.model.AppLanguage.ENGLISH.label)
         assertEquals("English", com.biplov.kaihatch.model.AppLanguage.ENGLISH.nativeName)
-        assertEquals("es", com.biplov.kaihatch.model.AppLanguage.SPANISH.tag)
-        assertEquals("Español", com.biplov.kaihatch.model.AppLanguage.SPANISH.nativeName)
-        assertEquals("fr", com.biplov.kaihatch.model.AppLanguage.FRENCH.tag)
-        assertEquals("Français", com.biplov.kaihatch.model.AppLanguage.FRENCH.nativeName)
-        assertEquals("de", com.biplov.kaihatch.model.AppLanguage.GERMAN.tag)
-        assertEquals("Deutsch", com.biplov.kaihatch.model.AppLanguage.GERMAN.nativeName)
-        assertEquals("it", com.biplov.kaihatch.model.AppLanguage.ITALIAN.tag)
-        assertEquals("Italiano", com.biplov.kaihatch.model.AppLanguage.ITALIAN.nativeName)
-        assertEquals("pt-BR", com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_BR.tag)
-        assertEquals("Português (Brasil)", com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_BR.nativeName)
-        assertEquals("pt-PT", com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_PT.tag)
-        assertEquals("Português (Portugal)", com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_PT.nativeName)
-        assertEquals("nl", com.biplov.kaihatch.model.AppLanguage.DUTCH.tag)
-        assertEquals("Nederlands", com.biplov.kaihatch.model.AppLanguage.DUTCH.nativeName)
-        assertEquals("ru", com.biplov.kaihatch.model.AppLanguage.RUSSIAN.tag)
-        assertEquals("Русский", com.biplov.kaihatch.model.AppLanguage.RUSSIAN.nativeName)
-        assertEquals("uk", com.biplov.kaihatch.model.AppLanguage.UKRAINIAN.tag)
-        assertEquals("Українська", com.biplov.kaihatch.model.AppLanguage.UKRAINIAN.nativeName)
-        assertEquals("pl", com.biplov.kaihatch.model.AppLanguage.POLISH.tag)
-        assertEquals("Polski", com.biplov.kaihatch.model.AppLanguage.POLISH.nativeName)
-        assertEquals("cs", com.biplov.kaihatch.model.AppLanguage.CZECH.tag)
-        assertEquals("Čeština", com.biplov.kaihatch.model.AppLanguage.CZECH.nativeName)
-        assertEquals("ro", com.biplov.kaihatch.model.AppLanguage.ROMANIAN.tag)
-        assertEquals("Română", com.biplov.kaihatch.model.AppLanguage.ROMANIAN.nativeName)
-        assertEquals("hu", com.biplov.kaihatch.model.AppLanguage.HUNGARIAN.tag)
-        assertEquals("Magyar", com.biplov.kaihatch.model.AppLanguage.HUNGARIAN.nativeName)
-        assertEquals("el", com.biplov.kaihatch.model.AppLanguage.GREEK.tag)
-        assertEquals("Ελληνικά", com.biplov.kaihatch.model.AppLanguage.GREEK.nativeName)
-        assertEquals("tr", com.biplov.kaihatch.model.AppLanguage.TURKISH.tag)
-        assertEquals("Türkçe", com.biplov.kaihatch.model.AppLanguage.TURKISH.nativeName)
-        assertEquals("ja", com.biplov.kaihatch.model.AppLanguage.JAPANESE.tag)
-        assertEquals("日本語", com.biplov.kaihatch.model.AppLanguage.JAPANESE.nativeName)
-        assertEquals("ko", com.biplov.kaihatch.model.AppLanguage.KOREAN.tag)
-        assertEquals("한국어", com.biplov.kaihatch.model.AppLanguage.KOREAN.nativeName)
-        assertEquals("zh-CN", com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED.tag)
-        assertEquals("简体中文", com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED.nativeName)
-        assertEquals("zh-TW", com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL.tag)
-        assertEquals("繁體中文", com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL.nativeName)
         assertEquals("id", com.biplov.kaihatch.model.AppLanguage.INDONESIAN.tag)
+        assertEquals("Indonesian", com.biplov.kaihatch.model.AppLanguage.INDONESIAN.label)
         assertEquals("Bahasa Indonesia", com.biplov.kaihatch.model.AppLanguage.INDONESIAN.nativeName)
-        assertEquals("ms", com.biplov.kaihatch.model.AppLanguage.MALAY.tag)
-        assertEquals("Bahasa Melayu", com.biplov.kaihatch.model.AppLanguage.MALAY.nativeName)
-        assertEquals("vi", com.biplov.kaihatch.model.AppLanguage.VIETNAMESE.tag)
-        assertEquals("Tiếng Việt", com.biplov.kaihatch.model.AppLanguage.VIETNAMESE.nativeName)
-        assertEquals("th", com.biplov.kaihatch.model.AppLanguage.THAI.tag)
-        assertEquals("ไทย", com.biplov.kaihatch.model.AppLanguage.THAI.nativeName)
-        assertEquals("fil", com.biplov.kaihatch.model.AppLanguage.FILIPINO.tag)
-        assertEquals("Filipino", com.biplov.kaihatch.model.AppLanguage.FILIPINO.nativeName)
-        assertEquals("ar", com.biplov.kaihatch.model.AppLanguage.ARABIC.tag)
-        assertEquals("العربية", com.biplov.kaihatch.model.AppLanguage.ARABIC.nativeName)
-        assertTrue(com.biplov.kaihatch.model.AppLanguage.ARABIC.isRtl)
-        assertEquals("he", com.biplov.kaihatch.model.AppLanguage.HEBREW.tag)
-        assertEquals("עברית", com.biplov.kaihatch.model.AppLanguage.HEBREW.nativeName)
-        assertTrue(com.biplov.kaihatch.model.AppLanguage.HEBREW.isRtl)
-        assertEquals("fa", com.biplov.kaihatch.model.AppLanguage.PERSIAN.tag)
-        assertEquals("فارسی", com.biplov.kaihatch.model.AppLanguage.PERSIAN.nativeName)
-        assertTrue(com.biplov.kaihatch.model.AppLanguage.PERSIAN.isRtl)
-        assertEquals("sv", com.biplov.kaihatch.model.AppLanguage.SWEDISH.tag)
-        assertEquals("Svenska", com.biplov.kaihatch.model.AppLanguage.SWEDISH.nativeName)
-        assertEquals("da", com.biplov.kaihatch.model.AppLanguage.DANISH.tag)
-        assertEquals("Dansk", com.biplov.kaihatch.model.AppLanguage.DANISH.nativeName)
-        assertEquals("nb", com.biplov.kaihatch.model.AppLanguage.NORWEGIAN_BOKMAL.tag)
-        assertEquals("Norsk bokmål", com.biplov.kaihatch.model.AppLanguage.NORWEGIAN_BOKMAL.nativeName)
-        assertEquals("fi", com.biplov.kaihatch.model.AppLanguage.FINNISH.tag)
-        assertEquals("Suomi", com.biplov.kaihatch.model.AppLanguage.FINNISH.nativeName)
         assertEquals(false, com.biplov.kaihatch.model.AppLanguage.ENGLISH.isRtl)
+        assertEquals(false, com.biplov.kaihatch.model.AppLanguage.INDONESIAN.isRtl)
+        assertEquals(3, com.biplov.kaihatch.model.AppLanguage.entries.size)
 
         assertEquals(com.biplov.kaihatch.model.AppLanguage.SYSTEM, com.biplov.kaihatch.model.AppLanguage.fromSavedValue(null))
         assertEquals(com.biplov.kaihatch.model.AppLanguage.SYSTEM, com.biplov.kaihatch.model.AppLanguage.fromSavedValue(""))
@@ -365,65 +306,27 @@ class ExampleUnitTest {
         assertEquals(com.biplov.kaihatch.model.AppLanguage.ENGLISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ENGLISH"))
         assertEquals(com.biplov.kaihatch.model.AppLanguage.ENGLISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("en"))
         assertEquals(com.biplov.kaihatch.model.AppLanguage.ENGLISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("en-US"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.SPANISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("es-ES"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.FRENCH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("fr-FR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.GERMAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("de-DE"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.ITALIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("it-IT"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_BR, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt-BR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_BR, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt_BR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_BR, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_PT, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt-PT"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_PT, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt_PT"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_PT, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt-AO"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PORTUGUESE_PT, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pt-MZ"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.DUTCH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("nl-NL"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.RUSSIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ru-RU"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.UKRAINIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("uk-UA"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.POLISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("pl-PL"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CZECH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("cs-CZ"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.ROMANIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ro-RO"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.HUNGARIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("hu-HU"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.GREEK, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("el-GR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.TURKISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("tr-TR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.JAPANESE, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ja-JP"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.KOREAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ko-KR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-CN"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-Hans-CN"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-Hans-SG"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-TW"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-Hant-TW"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-Hant-HK"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-HK"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("zh-MO"))
+        assertEquals(com.biplov.kaihatch.model.AppLanguage.INDONESIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("INDONESIAN"))
         assertEquals(com.biplov.kaihatch.model.AppLanguage.INDONESIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("id-ID"))
         assertEquals(com.biplov.kaihatch.model.AppLanguage.INDONESIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("in-ID"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.MALAY, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ms-MY"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.VIETNAMESE, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("vi-VN"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.THAI, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("th-TH"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.FILIPINO, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("fil-PH"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.FILIPINO, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("tl-PH"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.ARABIC, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ar-SA"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.HEBREW, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("he-IL"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.HEBREW, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("iw-IL"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.PERSIAN, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("fa-IR"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.SWEDISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("sv-SE"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.DANISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("da-DK"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.NORWEGIAN_BOKMAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("nb-NO"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.NORWEGIAN_BOKMAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("no-NO"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.NORWEGIAN_BOKMAL, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("nn-NO"))
-        assertEquals(com.biplov.kaihatch.model.AppLanguage.FINNISH, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("fi-FI"))
+        // Bahasa yang sudah dihapus fallback ke SYSTEM
+        assertEquals(com.biplov.kaihatch.model.AppLanguage.SYSTEM, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("es-ES"))
+        assertEquals(com.biplov.kaihatch.model.AppLanguage.SYSTEM, com.biplov.kaihatch.model.AppLanguage.fromSavedValue("ja-JP"))
 
         // Unsupported languages return null from matchSupportedLanguage
         org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("hi-IN"))
         org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("sw-KE"))
-        org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("bn-BD"))
+        org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("es-ES"))
+        org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("ja-JP"))
         org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage(""))
         org.junit.Assert.assertNull(com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage(null))
+        assertEquals(com.biplov.kaihatch.model.AppLanguage.INDONESIAN, com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("id-ID"))
+        assertEquals(com.biplov.kaihatch.model.AppLanguage.INDONESIAN, com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("in-ID"))
+        assertEquals(com.biplov.kaihatch.model.AppLanguage.ENGLISH, com.biplov.kaihatch.model.AppLanguage.matchSupportedLanguage("en-US"))
 
-        // Picker list visibility when device language is supported vs unsupported
-        assertEquals(33, com.biplov.kaihatch.model.AppLanguage.filterByQuery("", includeSystemDefault = true).size)
-        assertEquals(32, com.biplov.kaihatch.model.AppLanguage.filterByQuery("", includeSystemDefault = false).size)
+        // Picker list: 3 dengan System, 2 tanpa System
+        assertEquals(3, com.biplov.kaihatch.model.AppLanguage.filterByQuery("", includeSystemDefault = true).size)
+        assertEquals(2, com.biplov.kaihatch.model.AppLanguage.filterByQuery("", includeSystemDefault = false).size)
         assertEquals(
             false,
             com.biplov.kaihatch.model.AppLanguage.filterByQuery("", includeSystemDefault = false)
@@ -434,48 +337,47 @@ class ExampleUnitTest {
         )
 
         // Default language resolution & manual selection preservation
-        // 1. Fresh install with supported device language -> SYSTEM
+        // 1. Fresh install dengan bahasa sistem didukung -> SYSTEM
         assertEquals(
             com.biplov.kaihatch.model.AppLanguage.SYSTEM,
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = false,
                 savedPreferenceRaw = null,
-                systemLanguageTag = "es-MX"
+                systemLanguageTag = "id-ID"
             )
         )
-        // 2. Fresh install with unsupported device language -> ENGLISH
         assertEquals(
-            com.biplov.kaihatch.model.AppLanguage.ENGLISH,
+            com.biplov.kaihatch.model.AppLanguage.SYSTEM,
+            com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
+                hasUserSavedPreference = false,
+                savedPreferenceRaw = null,
+                systemLanguageTag = "en-US"
+            )
+        )
+        // 2. Fresh install dengan bahasa sistem tidak didukung -> INDONESIAN (fallback build ini)
+        assertEquals(
+            com.biplov.kaihatch.model.AppLanguage.INDONESIAN,
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = false,
                 savedPreferenceRaw = null,
                 systemLanguageTag = "hi-IN"
             )
         )
-        // 3. Device language later becomes supported (without manual override) -> SYSTEM available & active
+        // 3. Pilihan manual user TIDAK PERNAH di-override
         assertEquals(
-            com.biplov.kaihatch.model.AppLanguage.SYSTEM,
-            com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
-                hasUserSavedPreference = false,
-                savedPreferenceRaw = null,
-                systemLanguageTag = "ja-JP"
-            )
-        )
-        // 4. Existing user's manually selected language is NEVER overridden (whether device is supported or unsupported)
-        assertEquals(
-            com.biplov.kaihatch.model.AppLanguage.SPANISH,
+            com.biplov.kaihatch.model.AppLanguage.INDONESIAN,
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = true,
-                savedPreferenceRaw = "SPANISH",
+                savedPreferenceRaw = "INDONESIAN",
                 systemLanguageTag = "hi-IN"
             )
         )
         assertEquals(
-            com.biplov.kaihatch.model.AppLanguage.SPANISH,
+            com.biplov.kaihatch.model.AppLanguage.INDONESIAN,
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = true,
-                savedPreferenceRaw = "SPANISH",
-                systemLanguageTag = "de-DE"
+                savedPreferenceRaw = "INDONESIAN",
+                systemLanguageTag = "en-US"
             )
         )
         assertEquals(
@@ -483,12 +385,12 @@ class ExampleUnitTest {
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = true,
                 savedPreferenceRaw = "ENGLISH",
-                systemLanguageTag = "fr-FR"
+                systemLanguageTag = "id-ID"
             )
         )
-        // 5. User who selected SYSTEM falls back to ENGLISH if device becomes unsupported, and returns to SYSTEM when supported
+        // 4. User yang pilih SYSTEM fallback ke INDONESIAN kalau device jadi tidak didukung
         assertEquals(
-            com.biplov.kaihatch.model.AppLanguage.ENGLISH,
+            com.biplov.kaihatch.model.AppLanguage.INDONESIAN,
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = true,
                 savedPreferenceRaw = "SYSTEM",
@@ -500,7 +402,7 @@ class ExampleUnitTest {
             com.biplov.kaihatch.data.LanguageHelper.resolveEffectiveLanguageForState(
                 hasUserSavedPreference = true,
                 savedPreferenceRaw = "SYSTEM",
-                systemLanguageTag = "pt-PT"
+                systemLanguageTag = "id-ID"
             )
         )
 
@@ -508,10 +410,10 @@ class ExampleUnitTest {
         try {
             com.biplov.kaihatch.data.LanguageHelper.systemLanguageTagOverrideForTesting = "hi-IN"
             assertEquals(false, com.biplov.kaihatch.data.LanguageHelper.isDeviceLanguageSupported())
-            com.biplov.kaihatch.data.LanguageHelper.systemLanguageTagOverrideForTesting = "zh-Hant-HK"
+            com.biplov.kaihatch.data.LanguageHelper.systemLanguageTagOverrideForTesting = "id-ID"
             assertTrue(com.biplov.kaihatch.data.LanguageHelper.isDeviceLanguageSupported())
             assertEquals(
-                com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL,
+                com.biplov.kaihatch.model.AppLanguage.INDONESIAN,
                 com.biplov.kaihatch.data.LanguageHelper.matchDeviceSystemLanguage()
             )
         } finally {
@@ -523,40 +425,8 @@ class ExampleUnitTest {
             com.biplov.kaihatch.model.AppLanguage.filterByQuery("english")
         )
         assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.SPANISH),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("español")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.JAPANESE),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("日本語")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.KOREAN),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("한국어")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.CHINESE_SIMPLIFIED),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("简体中文")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.CHINESE_TRADITIONAL),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("繁體中文")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.ARABIC),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("العربية")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.HEBREW),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("עברית")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.PERSIAN),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("فارسی")
-        )
-        assertEquals(
-            listOf(com.biplov.kaihatch.model.AppLanguage.NORWEGIAN_BOKMAL),
-            com.biplov.kaihatch.model.AppLanguage.filterByQuery("Norsk bokmål")
+            listOf(com.biplov.kaihatch.model.AppLanguage.INDONESIAN),
+            com.biplov.kaihatch.model.AppLanguage.filterByQuery("indonesia")
         )
         assertEquals(
             listOf(com.biplov.kaihatch.model.AppLanguage.SYSTEM),
@@ -601,38 +471,8 @@ class ExampleUnitTest {
         assertTrue("Expected >380 strings in base strings.xml", baseMap.size > 380)
 
         val locales = listOf(
-            "values-es",
-            "values-fr",
-            "values-de",
-            "values-it",
-            "values-pt-rBR",
-            "values-pt-rPT",
-            "values-nl",
-            "values-ru",
-            "values-uk",
-            "values-pl",
-            "values-cs",
-            "values-ro",
-            "values-hu",
-            "values-el",
-            "values-tr",
-            "values-ja",
-            "values-ko",
-            "values-zh-rCN",
-            "values-zh-rTW",
             "values-in",
-            "values-ms",
-            "values-vi",
-            "values-th",
-            "values-b+fil",
-            "values-tl",
-            "values-ar",
-            "values-iw",
-            "values-fa",
-            "values-sv",
-            "values-da",
-            "values-nb",
-            "values-fi"
+            "values-id"
         )
         for (localeDir in locales) {
             val localeMap = parseStringMap(File(resRoot, "$localeDir/strings.xml"))
